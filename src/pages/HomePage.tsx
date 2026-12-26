@@ -145,16 +145,16 @@ export function HomePage() {
             <div className="fade-in-right">
               <p>
                 Halifax International Society for Krishna Consciousness is a registered charity organization since 2007.
-                Currently, we organize our weekly programs in a rental space at Centennial Arena, 27 Vimy Ave.
+                Currently, we organize our weekly programs at 29 Westwood Boulevard, Upper Tantallon.
               </p>
               <p>
                 Over the past 3 years alone, our cultural festivals have attracted over 12,000 visitors from the
                 Maritimes, reflecting the community&apos;s growth and enthusiasm.
               </p>
               <p>
-                However, the existing rental space increasingly limits functionality and regular programs, creating a
-                dire need for a bigger and permanent facility. A permanent temple is essential for providing a dedicated
-                space for daily worship, festivals, community outreach, and educational programs.
+                Our 7,700 sqft facility on 9 acres provides a dedicated space for daily worship, festivals, community
+                outreach, and educational programs—and with your support, we are working to expand and establish a
+                permanent temple home for generations to come.
               </p>
               <Link to="/new-temple" className="btn btn--maroon" style={{ marginTop: '1rem' }}>
                 <i className="fas fa-arrow-right" /> See the New Temple Plan
