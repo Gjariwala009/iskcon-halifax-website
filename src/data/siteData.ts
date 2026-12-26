@@ -241,8 +241,8 @@ export const NEW_TEMPLE_HIGHLIGHTS: FeatureItem[] = [
   },
   {
     icon: 'fas fa-leaf',
-    title: "GOVINDA's Restaurant",
-    description: 'Enjoy pure vegetarian, cruelty-free dining options.',
+    title: "Govinda's Snacks",
+    description: 'Enjoy pure vegetarian, sattvik snacks.',
   },
   {
     icon: 'fas fa-book-open',
@@ -255,9 +255,9 @@ export const NEW_TEMPLE_HIGHLIGHTS: FeatureItem[] = [
     description: 'Offering spiritual literature, clothing, and devotional items.',
   },
   {
-    icon: 'fas fa-ship',
-    title: 'Ashram & Boat Festivals Facility',
-    description: 'Dedicated facility for resident monks and unique water festivals.',
+    icon: 'fas fa-place-of-worship',
+    title: 'Ashram Facility',
+    description: 'Dedicated living facility for resident monks.',
   },
   {
     icon: 'fas fa-star-of-david',
@@ -266,7 +266,7 @@ export const NEW_TEMPLE_HIGHLIGHTS: FeatureItem[] = [
   },
   {
     icon: 'fas fa-car',
-    title: 'Parking for 80+ Vehicles',
+    title: 'Parking for 50 Vehicles',
     description: 'Ample parking space to accommodate our growing congregation.',
   },
   {
@@ -340,8 +340,8 @@ export const NEW_TEMPLE_FUTURE_ACTIVITIES: FeatureItem[] = [
   },
   {
     icon: 'fas fa-spa',
-    title: 'Yoga Studio & Govindas',
-    description: 'Blending yoga asanas with mantras, plus plant-based dining.',
+    title: "Yoga Studio & Govinda's",
+    description: "Blending yoga asanas with mantras, alongside Govinda's sattvik snacks.",
   },
 ];
 

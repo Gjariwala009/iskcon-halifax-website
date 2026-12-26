@@ -53,14 +53,15 @@ export function NewTemplePage() {
           <div className="grid grid--2 align-center">
             <div className="fade-in-left">
               <SectionHeader
-                subtitle="Our Future Home"
-                title="New Temple Location"
+                subtitle="Our Temple Home"
+                title="Temple Location"
                 dividerIconClass="fas fa-star-of-david"
                 align="left"
               />
               <p style={{ marginBottom: '1rem' }}>
-                After comprehensive research, our management has identified a 7,700 sqft property on 9 acres of land,
-                located at <strong>29 Westwood Blvd, Upper Tantallon, Nova Scotia</strong>.
+                Our community gathers at our 7,700 sqft facility on 9 acres of land, located at{' '}
+                <strong>29 Westwood Blvd, Upper Tantallon, Nova Scotia</strong>, where we host weekly programs and
+                continue developing our permanent temple vision.
               </p>
               <ul style={{ listStyle: 'none', padding: 0, lineHeight: 1.8 }}>
                 {LOCATION_FEATURES.map((feature) => (
@@ -88,7 +89,7 @@ export function NewTemplePage() {
           <SectionHeader
             subtitle="Project Details"
             title="Temple Highlights"
-            description="The new property will host a wide array of facilities designed to serve our diverse and growing community."
+            description="Our facility at 29 Westwood Blvd is designed to host a wide array of amenities serving our diverse and growing community."
             dividerIconClass="fas fa-star-of-david"
           />
 
