@@ -27,6 +27,7 @@ export const SITE_INFO = {
 
 export const NAV_LINKS: NavLinkItem[] = [
   { label: 'Home', to: '/' },
+  { label: 'Events', to: '/events' },
   { label: 'New Temple', to: '/new-temple' },
   { label: 'About', to: '/about' },
   { label: 'Visit Us', to: '/visit-us' },
@@ -380,7 +381,7 @@ export const DONATE_IMPACT_AREAS: FeatureItem[] = [
     icon: 'fa-solid fa-users',
     title: 'Community Programs',
     description:
-      'Supporting our weekly Sunday Feasts, major Vedic festivals, cultural events, and kirtan gatherings.',
+      'Supporting our weekly Saturday Feasts, major Vedic festivals, cultural events, and kirtan gatherings.',
   },
   {
     icon: 'fa-solid fa-bowl-rice',
@@ -525,9 +526,9 @@ export const VISIT_EXPECT_CARDS: CardItem[] = [
   {
     image: '/images/Prasadam%20Hall.jpeg',
     imageAlt: 'Prasadam Dining Hall',
-    tag: 'Free Sunday Feast',
-    title: 'Sunday Prasadam Feast',
+    tag: 'Free Saturday Feast',
+    title: 'Saturday Prasadam Feast',
     description:
-      'Every Sunday Feast program concludes with a sumptuous, sanctified vegetarian dinner served to all guests with love.',
+      'Every Saturday Feast program concludes with a sumptuous, sanctified vegetarian dinner served to all guests with love.',
   },
 ];

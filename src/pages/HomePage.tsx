@@ -3,6 +3,7 @@ import { AnimatedCounter } from '../components/AnimatedCounter';
 import { DonateButton } from '../components/DonateButton';
 import { MantraTicker } from '../components/MantraTicker';
 import { SectionHeader } from '../components/SectionHeader';
+import { UpcomingEventSpotlight } from '../components/UpcomingEventSpotlight';
 import {
   HOME_ACTIVITIES,
   HOME_FESTIVAL_CARDS,
@@ -46,6 +47,8 @@ export function HomePage() {
       </section>
 
       <MantraTicker />
+
+      <UpcomingEventSpotlight />
 
       {/* Welcome Section */}
       <section className="section section--cream">

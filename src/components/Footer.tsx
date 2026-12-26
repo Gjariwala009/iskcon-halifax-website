@@ -52,6 +52,9 @@ export function Footer() {
                 <Link to="/">Home</Link>
               </li>
               <li>
+                <Link to="/events">2027 Events</Link>
+              </li>
+              <li>
                 <Link to="/about">About Us</Link>
               </li>
               <li>
@@ -70,7 +73,7 @@ export function Footer() {
             <h3 className="footer__heading">Programs</h3>
             <ul className="footer__links">
               <li>
-                <Link to="/new-temple">Sunday Feast</Link>
+                <Link to="/new-temple">Saturday Feast</Link>
               </li>
               <li>
                 <Link to="/new-temple">Bhagavad-Gita Study</Link>

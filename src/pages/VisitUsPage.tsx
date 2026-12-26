@@ -349,7 +349,7 @@ export function VisitUsPage() {
           <SectionHeader
             subtitle="Your Visit Experience"
             title="What to Expect When You Visit"
-            description="Whether you are attending a Sunday Feast, coming for kirtan, or visiting for the first time, our temple is open to all seekers of spiritual peace."
+            description="Whether you are attending a Saturday Feast, coming for kirtan, or visiting for the first time, our temple is open to all seekers of spiritual peace."
           />
 
           <div className="grid grid--3">
