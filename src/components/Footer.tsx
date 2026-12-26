@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
-import { SITE_INFO, ZEFFY_DONATION_URL } from '../data/siteData';
+import { DonateButton } from './DonateButton';
+import { SITE_INFO } from '../data/siteData';
 
 export function Footer() {
   return (
@@ -57,9 +58,7 @@ export function Footer() {
                 <Link to="/new-temple">New Temple</Link>
               </li>
               <li>
-                <a zeffy-form-link={ZEFFY_DONATION_URL} style={{ cursor: 'pointer' }}>
-                  Donate
-                </a>
+                <DonateButton className="footer__link-button">Donate</DonateButton>
               </li>
               <li>
                 <Link to="/visit-us">Visit Us</Link>
