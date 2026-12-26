@@ -175,7 +175,7 @@ export function AboutPage() {
             Be Part of Our Journey
           </h2>
           <p className="mb-5" style={{ maxWidth: '600px', marginLeft: 'auto', marginRight: 'auto', color: 'var(--color-text)' }}>
-            Experience the joy of Bhakti Yoga. Join us for our Sunday programs or support our efforts to build a new
+            Experience the joy of Bhakti Yoga. Join us for our Saturday programs or support our efforts to build a new
             temple for the community.
           </p>
           <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>

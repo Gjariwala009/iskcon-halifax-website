@@ -44,3 +44,35 @@ export interface DarshanScheduleRow {
     value: string;
   }[];
 }
+
+export type EventCategory = 'festival' | 'kirtan';
+
+export interface FestivalEvent {
+  id: string;
+  title: string;
+  /** Start date in YYYY-MM-DD format (local Atlantic Time calendar date). */
+  date: string;
+  /** Optional end date in YYYY-MM-DD format for multi-day festivals. */
+  endDate?: string;
+  category: EventCategory;
+  description: string;
+  tentative?: boolean;
+  note?: string;
+  highlight?: boolean;
+}
+
+export interface EkadashiDay {
+  id: string;
+  name: string;
+  alternateName?: string;
+  date: string; // YYYY-MM-DD
+  month: string; // Lunar month (Masa)
+  paksha: 'Shukla (Waxing)' | 'Krishna (Waning)';
+  meaning: string;
+  summary: string;
+  storyTitle: string;
+  story: string[];
+  puranaSource: string;
+  spiritualSignificance: string;
+  observanceTips: string[];
+}
