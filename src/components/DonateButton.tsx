@@ -1,5 +1,5 @@
 import type { CSSProperties, ReactNode } from 'react';
-import { ZEFFY_DONATION_URL } from '../data/siteData';
+import { useDonationModal } from '../context/DonationModalContext';
 
 interface DonateButtonProps {
   className?: string;
@@ -8,15 +8,16 @@ interface DonateButtonProps {
 }
 
 export function DonateButton({ className = 'btn btn--maroon', style, children }: DonateButtonProps) {
+  const { openDonationModal } = useDonationModal();
+
   return (
-    <a
+    <button
+      type="button"
       className={className}
       style={{ cursor: 'pointer', ...style }}
-      zeffy-form-link={ZEFFY_DONATION_URL}
-      role="button"
-      tabIndex={0}
+      onClick={openDonationModal}
     >
       {children}
-    </a>
+    </button>
   );
 }
